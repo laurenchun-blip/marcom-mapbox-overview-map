@@ -141,3 +141,20 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Mapbox private data workflow
+mapbox-data/input/
+mapbox-data/output/
+mapbox-data/manifests/
+
+# Raw/generated data files
+*.csv
+*.geojson
+
+# Keep safe example data if needed
+!mapbox-data/examples/
+!mapbox-data/examples/*.geojson
+!mapbox-data/examples/*.csv
+
+# Engineer handoff files / private Mapbox source data
+mapbox-heatmap-points/
